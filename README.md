@@ -1,6 +1,6 @@
 # LinguaFast — public signed Android releases
 
-[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://stylish-future-designs.jazzy-buddy-4540.chatgpt.site)
+[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/linguafast/apps/)
 
 **Build 51 (v1.51.0)** lets you finish Translate dictation with a pause or second tap. If Android cannot confirm the words, review them before inserting them. Builds 49 and 50 added direction suggestions that preserve your draft. Auto-translate runs as you type. Choose Auto-detect separately for the source language.
 
