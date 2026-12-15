@@ -1,8 +1,14 @@
 # LinguaFast — public signed Android releases
 
-## Current published release — 21 November 2026
+[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://stylish-future-designs.jazzy-buddy-4540.chatgpt.site)
 
-**Latest owner-confirmed release:** [LinguaFast v1.36.0 / build 36](https://github.com/madbit1/linguafast-updates/releases/tag/android-v36). The signed `LinguaFast_v36_Update.apk` was built and verified on the owner's Samsung in Termux, published on GitHub and downloaded back with SHA-256 `4458dc6c58d5dbb72d0bb6090d1c0c9ec88bedc9dabff1ab955c3d761615a35f`. **The owner then confirmed a successful in-app update to v36 and supplied screenshots from the installed device.** This is confirmation of one tested Samsung update, not a guarantee for every Android device or network.
+**Build 51 (v1.51.0)** lets you finish Translate dictation with a pause or second tap. If Android cannot confirm the words, review them before inserting them. Builds 49 and 50 added direction suggestions that preserve your draft. Auto-translate runs as you type. Choose Auto-detect separately for the source language.
+
+[Build 51 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v51) · APK SHA-256 `37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34`. Check the matching release page for other builds.
+
+## Historical release record — 21 November 2026
+
+**Earlier owner-confirmed release:** [LinguaFast v1.36.0 / build 36](https://github.com/madbit1/linguafast-updates/releases/tag/android-v36). The signed `LinguaFast_v36_Update.apk` was built and verified on the owner's Samsung in Termux, published on GitHub and downloaded back with SHA-256 `4458dc6c58d5dbb72d0bb6090d1c0c9ec88bedc9dabff1ab955c3d761615a35f`. **The owner then confirmed a successful in-app update to v36 and supplied screenshots from the installed device.** This is confirmation of one tested Samsung update, not a guarantee for every Android device or network.
 
 **What's new:** v35 restored large borderless Translate shortcuts and a working permission handoff; v36 retains one horizontal row of thumb-sized icons, makes History and Saved entries readable at full height and tappable, and preserves the successful in-app updater. The user's screenshots confirm the layout improvements and live translation, but do not independently confirm every saved-record action.
 
@@ -45,7 +51,7 @@ The public product website source is in [`docs/`](docs/), separate from the priv
 
 **Developer credit:** Stylish Future Technologies. This is the **public, binary-only distribution repository** for LinguaFast. Application source remains in the separate **private** repository `madbit1/chat-translator`. Never upload source, signing keys, passwords, tokens, microphone recordings, local history or user data here.
 
-## Releases and current status — 19 November 2026
+## Historical releases — 19 November 2026
 
 - **Latest published:** [LinguaFast v1.23.0 / Android build23](https://github.com/madbit1/linguafast-updates/releases/tag/android-v23); [`LinguaFast_v23_Update.apk`](https://github.com/madbit1/linguafast-updates/releases/download/android-v23/LinguaFast_v23_Update.apk). **SHA-256:** `fa9b756c0c0379b551d8405e28daa897c133f8b2f927d6512969b33d31a59ac9`. The owner's Termux publisher verified the release APK's signature and SHA-256, uploaded APK/checksum assets, downloaded the APK back and confirmed its checksum, then explicitly reported **`PUBLISHED`** and **`PUBLIC UPDATE FEED VERIFIED`**.
 - **Previous release:** [android-v22](https://github.com/madbit1/linguafast-updates/releases/tag/android-v22), SHA-256 `16ceed60b943f4bb83faa8dfffb97dcd1033e51da2fdf623063a52df37b37d12`. Earlier releases stay intact.
