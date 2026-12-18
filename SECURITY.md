@@ -1,6 +1,10 @@
 # LinguaFast — security and safe installation
 
-## Current state — 21 November 2026 (v34)
+## Verify a download
+
+Use the [official stable release](https://github.com/madbit1/linguafast-updates/releases/latest). Check the version, APK name and SHA-256 against the same release. A matching digest confirms file integrity only. Stop if a device security service warns you. Keep keys, private logs and transcripts out of public issues.
+
+## Historical state — 21 November 2026 (v34)
 
 **Published:** [android-v34](https://github.com/madbit1/linguafast-updates/releases/tag/android-v34), APK `LinguaFast_v34_Update.apk`, owner-confirmed SHA-256 `198565a6dae17750b07ab31374a97cbb1f47514e054486692ba7e5ae3bb7c2e2` from local signing/validation and GitHub download-back verification.
 
@@ -14,7 +18,7 @@ Official website: https://madbit1.github.io/linguafast/ — [privacy](https://ma
 
 ## Historical security review notes (older releases; superseded current-status statements below)
 
-## Current release (19 November 2026)
+## Historical release (19 November 2026)
 
 The owner published [signed LinguaFast android-v21](https://github.com/madbit1/linguafast-updates/releases/tag/android-v21) with APK/checksum assets. The publisher downloaded the public APK back and verified SHA-256 `3e05073969d9f41218aa72ea0d34fdff54d382c6e9d4d0f9a53ceb14f9e34440`. The current v21 code also verifies a downloaded update against the matching GitHub `.sha256` file before Android installer handoff; **real on-device behavior has not been validated**. The prior Play Protect **“Harmful app blocked”** report is unresolved, not necessarily reproduced on v21. Signature and digest matching are integrity checks, **not proof that the APK is safe**. Never override Play Protect/Auto Blocker to install a flagged app.
 
@@ -29,7 +33,7 @@ The private developer source now has an **unpublished v21** improvement: before 
 
 For the prior **“Harmful app blocked”** warning, the affected binary/version is not conclusively identified by the historical screenshot. Follow [Google's developer guidance](https://developers.google.com/android/play-protect/warning-dev-guidance) and, after proper review if classification appears erroneous, the [official appeal form](https://support.google.com/googleplay/android-developer/contact/protectappeals). The form requests the APK's VirusTotal SHA-256 and supporting details. No appeal or Google clearance is claimed. **Do not bypass Play Protect or Samsung security checks.**
 
-## Current distribution and known issue
+## Historical distribution and known issue
 
 A previous installation attempt on Samsung showed Google Play Protect **“Harmful app blocked”** and Samsung Auto Blocker **“Unknown app blocked.”** The exact Google classification reason and remediation are **not established**, so do not assume a false positive or say the app is security-cleared. No user should be instructed to disable Play Protect/Auto Blocker or choose an override to install a flagged APK.
 

@@ -2,9 +2,9 @@
 
 [Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/linguafast/apps/)
 
-**Build 51 (v1.51.0)** lets you finish Translate dictation with a pause or second tap. If Android cannot confirm the words, review them before inserting them. Builds 49 and 50 added direction suggestions that preserve your draft. Auto-translate runs as you type. Choose Auto-detect separately for the source language.
+**Build 52 (v1.52.0)** adjusts the Translate editor when the Android keyboard opens or changes height. The [user guide](https://madbit1.github.io/linguafast/support.html#keyboard) also covers voice input, draft recovery and language direction.
 
-[Build 51 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v51) · APK SHA-256 `37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34`. Check the matching release page for other builds.
+[Build 52 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v52) · APK SHA-256 `5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe`. For other builds, use the checksum on the matching release page.
 
 ## Historical release record — 21 November 2026
 

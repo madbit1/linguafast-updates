@@ -1,9 +1,9 @@
 # LinguaFast — Privacy and data use
 
-**Last updated:** 21 November 2026  
-**Developer credit:** Stylish Future Technologies  
+**Last updated:** 18 December 2026<br>
+**Website brand:** Stylish Future Designs (earlier developer credit “Stylish Future Technologies”)<br>
 **Product:** LinguaFast Android application, package `com.linguafast.translatox`  
-**Current public release:** v1.34.0 / build34
+**Reviewed release:** v1.52.0 / build 52 · [Full privacy policy](https://madbit1.github.io/linguafast/privacy.html)
 
 **Status:** This notice explains the features and data flows evident in the current application source. The developer has **not yet published a verified privacy contact/controller address or completed a documented legal/provider assessment**. Those items must be completed before describing the app as production-approved or broadly releasing a new version. This is not a claim of UK GDPR, EU GDPR or Google Play compliance.
 
@@ -12,6 +12,12 @@
 LinguaFast works with the text you enter, speech-to-text transcripts, languages you select, translations, optional AI instructions, and settings. When you choose to save or keep records, these may include your own or other people's words; avoid putting confidential or sensitive information into public translation or AI services.
 
 The app can use Android's microphone permission when you tap a voice-input control. The installed Android speech-recognition provider may process spoken audio locally or send it to a remote service; the app does **not** guarantee offline voice recognition or prevent the speech provider from processing audio under its own policy.
+
+## Drafts, speech and automatic translation
+
+Auto-translate can send incomplete text after a pause, including pasted or inserted words. Switch it off to review a draft first. Proofreading and translation are separate requests. With automatic AI failover enabled, other configured providers may receive the same text. Speech playback uses the selected device engine and may involve an online service.
+
+Drafts and previous text can remain locally until cleared. Manual backups may contain drafts. Clear local data removes the local drafts but leaves external copies.
 
 ## Where the information goes
 
