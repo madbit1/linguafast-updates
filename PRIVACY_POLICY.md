@@ -34,6 +34,14 @@ This notice does not assert that external service operators do not log or retain
 
 When you tap Polish on a typed/dictated draft in Translate or the Conversation draft field, the current draft text is sent to the selected AI provider. On a successful response, the corrected text replaces the draft automatically. Undo restores the previous exact text locally and requires **no new AI provider request**. No continuous per-keystroke AI proofreading is used, and live conversation speech is not silently polished. Long messages may be split into separate provider calls. The original is retained if the AI request fails; later user edits invalidate the older Undo to avoid overwriting new text. Provider billing and data processing still apply to the Polish request.
 
+## Advertising and travel offers in ad-supported builds
+
+When an Android build shows ads, it can display one Google banner or a travel offer at a time. Google Mobile Ads may process IP addresses, approximate location, advertising and device IDs, interactions and diagnostics for ad delivery, measurement and fraud prevention. Personalisation depends on consent and settings. Where available, review choices under Settings → Ad privacy.
+
+Travel offers are selected locally. Opening an offer takes you to Agoda or to GetYourGuide via Awin. These services may receive referral information, IP addresses and browser details and use cookies to attribute bookings. Stylish Future Designs may earn a commission. Translation text, voice recordings, history and API keys are not supplied as advertising parameters.
+
+[How Google uses data](https://policies.google.com/technologies/partner-sites)
+
 ## Your controls, retention and deletion
 
 Translation history and conversations default to a **365-day** age limit, adjustable to **30 days, 90 days, 365 days, or keep until deleted**, with the record caps above. Missing timestamps from migrated records are assigned a migration-date anchor to avoid silently discarding them. Saved favourites and reusable phrases remain until deleted or affected by storage limits.
