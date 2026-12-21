@@ -1,15 +1,17 @@
 # LinguaFast — Privacy and data use
 
-**Last updated:** 18 December 2026<br>
+**Last updated:** 21 December 2026<br>
 **Website brand:** Stylish Future Designs (earlier developer credit “Stylish Future Technologies”)<br>
 **Product:** LinguaFast Android application, package `com.linguafast.translatox`  
-**Reviewed release:** v1.52.0 / build 52 · [Full privacy policy](https://madbit1.github.io/linguafast/privacy.html)
+**Reviewed release:** v1.53.0 / build 53 · [Full privacy policy](https://madbit1.github.io/linguafast/privacy.html)
 
 **Status:** This notice explains the features and data flows evident in the current application source. The developer has **not yet published a verified privacy contact/controller address or completed a documented legal/provider assessment**. Those items must be completed before describing the app as production-approved or broadly releasing a new version. This is not a claim of UK GDPR, EU GDPR or Google Play compliance.
 
 ## What information the app uses
 
 LinguaFast works with the text you enter, speech-to-text transcripts, languages you select, translations, optional AI instructions, and settings. When you choose to save or keep records, these may include your own or other people's words; avoid putting confidential or sensitive information into public translation or AI services.
+
+Voice input is optional. You can type instead and deny microphone access in Android settings. The speech service returns text to LinguaFast. Online translation can send that text to a translation provider. The speech service determines how long it retains audio.
 
 The app can use Android's microphone permission when you tap a voice-input control. The installed Android speech-recognition provider may process spoken audio locally or send it to a remote service; the app does **not** guarantee offline voice recognition or prevent the speech provider from processing audio under its own policy.
 
@@ -25,7 +27,7 @@ Drafts and previous text can remain locally until cleared. Manual backups may co
 - **Online translation:** when you translate, text and required language information are sent to the selected public translation service. The current instant path uses a Google translation endpoint, with MyMemory as fallback. Long text may be divided into several separate requests. Those services may process and retain information under their own terms.
 - **Optional AI:** enabling AI translation or Polish sends the request text plus your API key for authorization to the service/provider you choose (for example Gemini, Groq, OpenRouter, OpenAI, DeepSeek or a custom compatible provider). Long AI messages are processed as multiple smaller provider requests where applicable; this may increase API usage or charges. AI providers may independently decline certain text; the app cannot guarantee uncensored responses. Their collection, billing, retention and cross-border processing arrangements vary.
 - **Speech provider:** Android's installed recognition service may receive audio and return a transcript. Recognized text may then be sent to translation/AI providers as appropriate.
-- **Updates:** LinguaFast checks public GitHub release metadata and, on user request, downloads a signed APK. On Android 10+ the v34 updater uses a direct HTTPS connection, stores downloaded bytes in a pending file and verifies the published SHA-256 twice before exposing an APK for the Android installer. Older Android versions retain Android Download Manager. This newly released update path is still awaiting real-device verification. Network operators and providers may see ordinary connection metadata such as IP addresses. The app's signing key and your personal API keys are not intended to be uploaded to GitHub.
+- **Updates:** The GitHub edition checks public GitHub release metadata and, on user request, downloads a signed APK. On Android 10+ the v34 updater uses a direct HTTPS connection, stores downloaded bytes in a pending file and verifies the published SHA-256 twice before exposing an APK for the Android installer. Older Android versions retain Android Download Manager. This newly released update path is still awaiting real-device verification. Network operators and providers may see ordinary connection metadata such as IP addresses. The app's signing key and your personal API keys are not intended to be uploaded to GitHub.
 - **Sharing and backups:** Copy, Android sharing, and manual JSON backup put information into the clipboard or apps you select. Clipboard backups are **not encrypted**; the built-in record backup excludes AI API keys. Treat the contents as personal data.
 
 This notice does not assert that external service operators do not log or retain requests. To understand or request removal of provider-held records, consult the relevant provider's privacy policy and support channels.
@@ -36,7 +38,7 @@ When you tap Polish on a typed/dictated draft in Translate or the Conversation d
 
 ## Advertising and travel offers in ad-supported builds
 
-When an Android build shows ads, it can display one Google banner or a travel offer at a time. Google Mobile Ads may process IP addresses, approximate location, advertising and device IDs, interactions and diagnostics for ad delivery, measurement and fraud prevention. Personalisation depends on consent and settings. Where available, review choices under Settings → Ad privacy.
+When an Android build shows ads, it can display one Google banner or a travel offer at a time. Google Mobile Ads may collect and share IP addresses (which can indicate approximate location), advertising and other device IDs, app interactions such as taps and ad views, and diagnostic data such as crash logs and performance measurements. Google uses these data for advertising, analytics and fraud prevention. Non-personalised ads can still involve data collection. Personalisation depends on consent and settings. Where available, review choices under Settings → Ad privacy.
 
 Travel offers are selected locally. Opening an offer takes you to Agoda or to GetYourGuide via Awin. These services may receive referral information, IP addresses and browser details and use cookies to attribute bookings. Stylish Future Designs may earn a commission. Translation text, voice recordings, history and API keys are not supplied as advertising parameters.
 
@@ -54,7 +56,7 @@ Deleting content on your phone **does not erase copies already handled by extern
 
 ## Security
 
-The current Android manifest requests Internet, microphone, and package-install permission used for the optional user-approved GitHub update process. It disables Android automatic backup. Normal app updates must retain the package ID and signing identity. Security reviews are ongoing; no guarantee of risk-free software is made.
+The Google Play build declares advertising ID permissions for advertising and measurement. It does not request permission to install APKs. The separate GitHub edition requests installation permission for updates you approve. LinguaFast disables Android automatic backup. Normal app updates must retain the package ID and signing identity. Security reviews are ongoing; no guarantee of risk-free software is made.
 
 A previous attempted installation displayed Google Play Protect's **“Harmful app blocked”** warning. The cause has not been established. **Do not disable Android/Samsung security protections or override a harmful-app warning.** See [Security and release review](SECURITY.md).
 
