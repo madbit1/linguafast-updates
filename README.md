@@ -1,6 +1,10 @@
 # LinguaFast — public signed Android releases
 
-[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/linguafast/apps/)
+[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/)
+
+**[Build 53 (v1.53.0)](https://github.com/madbit1/linguafast-updates/releases/tag/android-v53) · 20 December 2026**
+
+The translation screen can show one small Google banner or one sponsored travel offer at a time. Open **Settings → Ad privacy** to review available Google ad choices. Travel offers open in your browser. Stylish Future Designs may earn a commission on bookings.
 
 **Build 52 (v1.52.0)** adjusts the Translate editor when the Android keyboard opens or changes height. The [user guide](https://madbit1.github.io/linguafast/support.html#keyboard) also covers voice input, draft recovery and language direction.
 
@@ -23,33 +27,11 @@ Only approved signed APKs and their checksums belong in release assets; never up
 
 
 
-## LinguaFast website and Google Play preparation
+## Website and privacy
 
-The official LinguaFast information website is prepared in the public [`docs/`](docs/) folder: product homepage, responsive CSS and illustrations, current GitHub release metadata, [privacy policy](docs/privacy.html) and [support/help](docs/support.html). It uses LinguaFast's real Android feature set and v23 release; any on-page phone or conversation examples are identified as **illustrations, not authentic screenshots**. Real Samsung screenshots still need to be captured for the Play listing.
+Visit [LinguaFast](https://madbit1.github.io/linguafast/) for the product guide and [privacy notice](https://madbit1.github.io/linguafast/privacy.html). GitHub Pages serves the [documentation mirror](https://madbit1.github.io/linguafast-updates/docs/) from [docs/](docs/). The public release repository distributes binaries separately from the private app source.
 
-**Free website address (once GitHub Pages is activated):** https://madbit1.github.io/linguafast-updates/ . Hosting is on GitHub Pages, not Vercel. The deployment workflow is [`deploy-website.yml`](.github/workflows/deploy-website.yml), deploying `docs/` on website changes; the owner must activate Pages once using repository administration. A first automated run failed with `Resource not accessible by integration` while attempting to create the Pages site; **do not claim the URL is live until a successful Pages deployment is verified**.
-
-From an existing authenticated GitHub CLI (e.g., the same Termux installation used to publish APKs), an owner may activate Pages for GitHub Actions and dispatch the website workflow:
-
-```sh
-gh api -X POST repos/madbit1/linguafast-updates/pages -f build_type=workflow --jq .html_url
-gh workflow run deploy-website.yml -R madbit1/linguafast-updates
-```
-
-If the first command reports an already-existing Pages site, use `gh api -X PUT repos/madbit1/linguafast-updates/pages -f build_type=workflow` instead. The GitHub Pages site can also be enabled at https://github.com/madbit1/linguafast-updates/settings/pages by selecting **GitHub Actions**.
-
-**Remaining for Google Play, independently of this website:** app-bundle publishing instead of only APK; target API 36+ (current source targets 35); removing the sideload self-install permission and self-update flow from the Play variant; accurate Data Safety declarations; a verified, private developer support/privacy contact; genuine screenshots; Play developer account and possible closed-test/identity requirements; investigation of the earlier Play Protect warning. Do not bypass device security.
-
-
-## Official LinguaFast website — free GitHub Pages
-
-The public product website source is in [`docs/`](docs/), separate from the private app source and from signed APK release assets. Its planned HTTPS address is **https://madbit1.github.io/linguafast-updates/**, with a dedicated [privacy page](docs/privacy.html) and [support/data deletion page](docs/support.html). It shows the current v23 Android capabilities, explicitly labelled illustrative previews, and a read-only public GitHub release lookup.
-
-**Site source has been committed and validated; Pages publishing must be switched on once.** From the already authenticated Termux `gh` CLI: `gh api -X POST repos/madbit1/linguafast-updates/pages -f 'source[branch]=main' -f 'source[path]=/docs'`. Alternatively use [repository Settings → Pages](https://github.com/madbit1/linguafast-updates/settings/pages), Source “Deploy from a branch”, Branch `main`, Folder `/docs`. The site should only be called live after verifying its HTTPS URL. No Vercel or another hosting account is used. Actual Android screenshots and a verified private support/contact address are still pending for Play Store review.
-
-
-
-**Developer credit:** Stylish Future Technologies. This is the **public, binary-only distribution repository** for LinguaFast. Application source remains in the separate **private** repository `madbit1/chat-translator`. Never upload source, signing keys, passwords, tokens, microphone recordings, local history or user data here.
+Stylish Future Designs was previously credited as Stylish Future Technologies.
 
 ## Historical releases — 19 November 2026
 
